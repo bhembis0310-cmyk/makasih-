@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#164b78">
+<title>Untuk Kayla 💙</title>
+<style>
+:root{
+  --deep:#164b78; --blue:#287eae; --sky:#73bfe2;
+  --baby:#c6e8f5; --ice:#eaf7fc; --white:#fff;
+  --ink:#153b58; --muted:#5e7e94;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; min-height:100vh; overflow-x:hidden; color:var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background:linear-gradient(135deg,#eaf7fc 0%,#c6e8f5 35%,#83c9e8 68%,#dff4fc 100%);
+}
+body:before,body:after{
+  content:""; position:fixed; z-index:-2; border-radius:50%; filter:blur(2px);
+  animation:drift 14s ease-in-out infinite alternate;
+}
+body:before{width:55vw;height:55vw;max-width:620px;max-height:620px;left:-18vw;top:-20vw;background:radial-gradient(circle,#fff9 0%,#fff0 70%)}
+body:after{width:60vw;height:60vw;max-width:700px;max-height:700px;right:-24vw;bottom:-30vw;background:radial-gradient(circle,#4aa9d755 0%,#4aa9d700 70%);animation-delay:-5s}
+@keyframes drift{to{transform:translate(35px,25px) scale(1.08)}}
+#floaters{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.floater{position:absolute;bottom:-50px;color:#fff;opacity:.55;animation:rise linear infinite;text-shadow:0 3px 14px #2e80aa55}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:28px 16px}
+.card{
+  width:min(100%,590px); min-height:490px; padding:clamp(28px,6vw,52px);
+  border:1px solid #ffffffb8; border-radius:30px;
+  background:linear-gradient(145deg,#ffffffdf,#f4fbffca);
+  box-shadow:0 24px 80px #174e7130, inset 0 1px 0 #fff;
+  backdrop-filter:blur(16px); text-align:center; position:relative; overflow:hidden;
+}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--deep),var(--sky),#fff)}
+.screen{display:none;animation:appear .7s cubic-bezier(.2,.8,.2,1) both}
+.screen.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.eyebrow{font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;color:#5685a2;font-weight:700}
+h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.4rem,8vw,4.3rem);line-height:1.08;margin:15px 0;color:var(--deep)}
+h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(1.8rem,6vw,2.65rem);line-height:1.2;color:var(--deep);margin:15px 0}
+p{font-size:1.04rem;line-height:1.85;color:#52748a;margin:16px auto;max-width:440px}
+.heart{font-size:3.5rem;display:inline-block;filter:drop-shadow(0 8px 12px #348ab344);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.13)}}
+button,.upload-label{
+  border:0; cursor:pointer; border-radius:999px; padding:14px 24px;
+  font-size:.98rem; font-weight:700; transition:transform .2s,box-shadow .2s,background .2s;
+}
+button:hover,.upload-label:hover{transform:translateY(-3px);box-shadow:0 12px 24px #1b5b8130}
+button:active{transform:scale(.97)}
+.primary{color:white;background:linear-gradient(110deg,#164b78,#328fbd);box-shadow:0 9px 22px #1b5b8133}
+.secondary{color:var(--deep);background:#dff2fb;border:1px solid #b8dfef}
+.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+.small-note{font-size:.82rem;color:#7694a8;margin-top:24px}
+.envelope{width:116px;height:84px;margin:28px auto 18px;position:relative;background:#a9d9ee;border-radius:8px;box-shadow:0 12px 25px #347da333}
+.envelope:before{content:"";position:absolute;inset:0;background:#d7f0fa;clip-path:polygon(0 0,50% 57%,100% 0)}
+.envelope:after{content:"♥";position:absolute;left:0;right:0;top:27px;color:#287eae;font-size:25px}
+.quote{font-family:Georgia,serif;font-size:1.16rem;color:#285d7e;line-height:1.9}
+.divider{width:54px;height:2px;border-radius:2px;background:#8ac9e5;margin:22px auto}
+.name{color:#287eae;font-family:Georgia,serif;font-style:italic}
+#typed{min-height:180px;white-space:pre-line}
+.photo-wrap{margin:22px auto 10px;width:150px;height:150px;border-radius:50%;border:5px solid white;box-shadow:0 10px 30px #164b7830;overflow:hidden;background:linear-gradient(145deg,#d9f2fc,#8ccce7);display:grid;place-items:center}
+.photo-wrap img{width:100%;height:100%;object-fit:cover;display:none}
+.photo-placeholder{font-size:2.8rem}
+.upload-label{display:inline-block;margin-top:10px;background:#e1f3fb;color:#245c7e;font-size:.82rem;padding:10px 16px}
+input[type=file]{display:none}
+#noBtn{position:relative}
+.music{position:fixed;right:16px;top:16px;z-index:5;background:#ffffffc9;color:var(--deep);border:1px solid #fff;padding:10px 14px;font-size:.82rem;box-shadow:0 6px 20px #174e7120}
+footer{font-size:.75rem;color:#66869b;margin-top:30px}
+.confetti{position:fixed;top:-15px;width:9px;height:14px;z-index:9;pointer-events:none;animation:fall 3.2s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+@media(max-width:480px){main{padding:68px 13px 22px}.card{padding:34px 23px;min-height:500px;border-radius:24px}p{font-size:.98rem}.music{top:10px;right:10px}}
+</style>
+</head>
+<body>
+<div id="floaters" aria-hidden="true"></div>
+<button class="music" id="musicBtn" type="button" aria-label="Putar atau jeda lagu">♫ Pilih lagu</button>
+<input id="musicInput" type="file" accept="audio/*" style="display:none">
+<main>
+<section class="card">
+  <div class="screen active" id="s1">
+    <div class="eyebrow">sebuah pesan kecil</div>
+    <div class="heart">💙</div>
+    <h1>Hai, Kayla!</h1>
+    <p>Ada sesuatu yang ingin aku tunjukkan kepadamu. Sesuatu yang mungkin sederhana, tetapi dibuat dengan penuh perasaan.</p>
+    <div class="buttons"><button class="primary" data-next="s2">Buka sesuatu untukmu 💌</button></div>
+    <div class="small-note">Dibuat khusus untukmu</div>
+  </div>
+
+  <div class="screen" id="s2">
+    <div class="eyebrow">untuk kamu, Kayla</div>
+    <div class="envelope"></div>
+    <h2>Sebuah surat kecil</h2>
+    <p class="quote" id="typed"></p>
+    <div class="buttons"><button class="primary" data-next="s3">Masih ada sesuatu lagi…</button></div>
+  </div>
+
+  <div class="screen" id="s3">
+    <div class="eyebrow">sedikit hal yang ingin kusampaikan</div>
+    <div class="heart">✨</div>
+    <h2>Kayla, tahu nggak?</h2>
+    <div class="divider"></div>
+    <p class="quote">Terkadang seseorang bisa membuat hari biasa terasa sedikit lebih istimewa, hanya dengan kehadirannya.</p>
+    <p>Dan entah bagaimana, kamu menjadi salah satu alasan mengapa aku ingin membuat sesuatu seperti ini.</p>
+    <div class="buttons"><button class="primary" data-next="s4">Lanjutkan 💙</button></div>
+  </div>
+
+  <div class="screen" id="s4">
+    <div class="eyebrow">ada satu pertanyaan</div>
+    <div class="heart">💙</div>
+    <h2><span class="name">Kayla</span>, bolehkah aku menjadi seseorang yang lebih spesial di hidupmu?</h2>
+    <p>Aku nggak tahu jawaban apa yang akan kamu berikan, tapi aku ingin mencoba mengungkapkan perasaanku.</p>
+    <div class="buttons">
+      <button class="primary" id="yesBtn">Iya, boleh! 💙</button>
+      <button class="secondary" id="noBtn">Belum bisa 🙈</button>
+    </div>
+    <div class="small-note">Apa pun jawabanmu, terima kasih sudah membaca sampai sini.</div>
+  </div>
+
+  <div class="screen" id="s5">
+    <div class="eyebrow">sebuah awal yang manis</div>
+    <div class="heart">💙</div>
+    <h1>Yeeeay!</h1>
+    <h2>Terima kasih, Kayla!</h2>
+    <p class="quote">Terima kasih sudah memberikan kesempatan ini.</p>
+    <p>Aku nggak berjanji semuanya akan selalu sempurna, tetapi aku ingin kita bisa saling mengenal lebih jauh, menciptakan banyak cerita, dan menikmati setiap prosesnya bersama.</p>
+    <div class="photo-wrap" id="photoWrap">
+      <span class="photo-placeholder">📷</span>
+      <img id="photoPreview" alt="Foto pilihanmu">
+    </div>
+    <label class="upload-label" for="photoInput">＋ Tambahkan foto (opsional)</label>
+    <input id="photoInput" type="file" accept="image/*">
+    <p><strong class="name">Senang rasanya bisa menyampaikan ini kepadamu, Kayla.</strong><br><em>Semoga ini menjadi awal cerita yang baik. 💙</em></p>
+    <div class="buttons"><button class="secondary" id="againBtn">Lihat dari awal ↺</button></div>
+  </div>
+  <footer>Untuk musik, tekan “Pilih lagu” lalu pilih file audio “Kota Ini Tak Sama Tanpamu” dari perangkatmu. · 💙</footer>
+</section>
+</main>
+<script>
+const screens=[...document.querySelectorAll('.screen')];
+function show(id){
+  screens.forEach(s=>s.classList.toggle('active',s.id===id));
+  if(id==='s2') typeMessage();
+  if(id==='s5') celebrate();
+}
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.next)));
+const message="Hai Kayla…\\n\\nAku sebenarnya tidak terlalu pandai mengungkapkan sesuatu melalui kata-kata. Terkadang ada banyak hal yang ingin disampaikan, tetapi sulit menemukan cara yang tepat untuk mengatakannya.\\n\\nJadi, kali ini aku mencoba menyampaikannya dengan cara yang sedikit berbeda.\\n\\nAku harap kamu menikmati sesuatu yang sederhana ini.";
+let typingRun=0;
+function typeMessage(){
+  const el=document.getElementById('typed'); const run=++typingRun; el.textContent='';
+  let i=0; const timer=setInterval(()=>{if(run!==typingRun){clearInterval(timer);return;}el.textContent=message.slice(0,++i);if(i>=message.length)clearInterval(timer);},24);
+}
+document.getElementById('yesBtn').addEventListener('click',()=>show('s5'));
+const noBtn=document.getElementById('noBtn');
+noBtn.addEventListener('click',()=>{noBtn.textContent='Terima kasih sudah jujur 💙';noBtn.style.transform='none';});
+noBtn.addEventListener('pointerenter',()=>{
+  if(window.matchMedia('(hover:hover)').matches){
+    const x=(Math.random()-.5)*90, y=(Math.random()-.5)*45;
+    noBtn.style.transform=`translate(${x}px,${y}px)`;
+  }
+});
+document.getElementById('againBtn').addEventListener('click',()=>show('s1'));
+document.getElementById('photoInput').addEventListener('change',e=>{
+  const file=e.target.files[0]; if(!file)return;
+  const img=document.getElementById('photoPreview'); img.src=URL.createObjectURL(file); img.style.display='block';
+  document.querySelector('.photo-placeholder').style.display='none';
+});
+function celebrate(){
+  for(let i=0;i<85;i++){
+    const c=document.createElement('i');c.className='confetti';
+    c.style.left=Math.random()*100+'vw';c.style.background=['#164b78','#73bfe2','#c6e8f5','#fff'][i%4];
+    c.style.animationDelay=Math.random()*1.4+'s';c.style.animationDuration=(2.4+Math.random()*2)+'s';
+    document.body.appendChild(c);setTimeout(()=>c.remove(),5000);
+  }
+}
+const floaters=document.getElementById('floaters');
+for(let i=0;i<19;i++){
+  const f=document.createElement('span');f.className='floater';f.textContent=['♡','♥','✦','·'][i%4];
+  f.style.left=Math.random()*100+'%';f.style.fontSize=(12+Math.random()*23)+'px';
+  f.style.animationDuration=(10+Math.random()*15)+'s';f.style.animationDelay=(-Math.random()*20)+'s';floaters.appendChild(f);
+}
+// Musik pilihan pengguna: pilih file audio "Kota Ini Tak Sama Tanpamu" dari perangkat.
+let selectedAudio = null;
+const musicBtn = document.getElementById('musicBtn');
+const musicInput = document.getElementById('musicInput');
+
+musicBtn.addEventListener('click', () => {
+  if (!selectedAudio) {
+    musicInput.click();
+    return;
+  }
+  if (selectedAudio.paused) {
+    selectedAudio.play().then(() => {
+      musicBtn.textContent = '♫ Jeda lagu';
+    }).catch(() => {
+      musicBtn.textContent = '♫ Putar lagu';
+    });
+  } else {
+    selectedAudio.pause();
+    musicBtn.textContent = '♫ Putar lagu';
+  }
+});
+
+musicInput.addEventListener('change', event => {
+  const file = event.target.files && event.target.files[0];
+  if (!file) return;
+  if (selectedAudio) {
+    selectedAudio.pause();
+    URL.revokeObjectURL(selectedAudio.src);
+  }
+  selectedAudio = new Audio(URL.createObjectURL(file));
+  selectedAudio.loop = true;
+  selectedAudio.volume = 0.65;
+  selectedAudio.addEventListener('ended', () => {
+    musicBtn.textContent = '♫ Putar lagu';
+  });
+  selectedAudio.play().then(() => {
+    musicBtn.textContent = '♫ Jeda lagu';
+  }).catch(() => {
+    musicBtn.textContent = '♫ Putar lagu';
+  });
+});
+</script>
+</body>
+</html>
